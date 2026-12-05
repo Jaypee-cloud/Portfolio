@@ -1,0 +1,83 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Jaypee | Portfolio</title>
+  <link rel="stylesheet" href="homepage.css">
+</head>
+<body>
+  <nav>
+    <a href="#home" class="logo">Jaypee<span>.</span></a>
+    <div class="links">
+      <a href="#about">About</a>
+      <a href="#services">Services</a>
+      <a href="#projects">Projects</a>
+      <a href="#contact" class="pill">Contact Me</a>
+    </div>
+  </nav>
+
+  <header id="home" class="hero">
+    <div class="intro">
+      <p class="tag">👋 Hello, I'm Jaypee</p>
+      <h1><span class="gradient">Creative builder</span><br>making websites<br>that feel alive</h1>
+      <p class="muted">Write one or two sentences about who you are and what you love to make.</p>
+      <a href="#projects" class="button">See my work →</a>
+    </div>
+    <div class="photo">
+      <div class="frame">
+        <span>Your photo</span>
+        <img src="photo.jpg" alt="Portrait of Jaypee" onerror="this.remove()">
+      </div>
+    </div>
+  </header>
+
+  <div class="marquee" aria-hidden="true">
+    <div>HTML ✦ CSS ✦ JavaScript ✦ Design ✦ GitHub ✦ Vercel ✦ HTML ✦ CSS ✦ JavaScript ✦ Design ✦ GitHub ✦ Vercel ✦&nbsp;</div>
+    <div>HTML ✦ CSS ✦ JavaScript ✦ Design ✦ GitHub ✦ Vercel ✦ HTML ✦ CSS ✦ JavaScript ✦ Design ✦ GitHub ✦ Vercel ✦&nbsp;</div>
+  </div>
+
+  <section id="about" class="reveal">
+    <h2>About <span class="gradient">me</span></h2>
+    <p class="muted">Share your background, your course or job, and your goals here.</p>
+  </section>
+
+  <section id="services" class="reveal">
+    <h2>What I <span class="gradient">can do</span></h2>
+    <div class="grid">
+      <article class="card"><b>🎨</b><h3>Web Design</h3><p>Clean layouts that are easy to use.</p></article>
+      <article class="card"><b>💻</b><h3>Development</h3><p>Responsive pages with HTML and CSS.</p></article>
+      <article class="card"><b>🚀</b><h3>Deployment</h3><p>Publishing sites online with Vercel.</p></article>
+    </div>
+  </section>
+
+  <section id="projects" class="reveal">
+    <h2>My <span class="gradient">projects</span></h2>
+    <div class="grid">
+      <article class="card"><h3>Project One</h3><p>Describe what you built and your role.</p></article>
+      <article class="card"><h3>Project Two</h3><p>Describe the problem it solves.</p></article>
+      <article class="card"><h3>Project Three</h3><p>Describe the tools you used.</p></article>
+    </div>
+  </section>
+
+  <section id="contact" class="reveal">
+    <h2>Let's <span class="gradient">talk</span></h2>
+    <p class="muted">Have an idea or an opportunity? Send me a message.</p>
+    <a href="mailto:you@example.com" class="button">Email me</a>
+  </section>
+
+  <footer>© 2026 Jaypee</footer>
+
+  <script>
+    if ('IntersectionObserver' in window) {
+      const watcher = new IntersectionObserver(entries => {
+        entries.forEach(e => { if (e.isIntersecting) e.target.classList.add('show'); });
+      }, { threshold: 0.15 });
+      document.querySelectorAll('.reveal').forEach(el => {
+        el.classList.add('hidden');
+        watcher.observe(el);
+      });
+    }
+  </script>
+</body>
+</html>
